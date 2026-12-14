@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>college - Admission Form</title>
+</head>
+<body bgcolor=lightgreen>
+ 
+<header>
+    <h1 align="center"><font color=yellow>Application Portal</font></h1>
+</header>
+ 
+<nav align="center">
+    <a href="index.html"><b>Home</b></a> &bull;
+    <a href="courses.html"><b>Our Courses</b></a> &bull;
+    <a href="register.html"><b>Admissions</b></a> &bull;
+    <a href="resourse.html"><b>Student Hub</b></a>
+</nav>
+ 
+<hr size="3" color=pink>
+ 
+<main>
+    <section>
+        <h2>Student registration</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend><b>student registeration</b></legend>
+                <br>
+ 
+                <label for="studentname">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Name" required>
+                <br><br>
+ 
+                <label for="useremail">Email :</label>
+                <input type="email" id="useremail" name="useremail" placeholder="abc@gmail.com" required><br><br>
+ 
+                <label for="usertel">Mobile Number:</label>
+                <input type="tel" id="usertel" name="usertel" placeholder="number"><br><br>
+ 
+                <label for="chosen_stream">Select Gender:</label>
+                <select id="chosen_stream" name="chosen_stream">
+                    <option value="male">MALE</option>
+                    <option value="female">FEMALE</option>
+                </select>
+                <br><br>
+ 
+                <label>Select Hostel Requirement:</label>
+                <input type="radio" id="hostel_yes" name="hostel" value="yes">
+                <label for="hostel_yes">Hosteller</label>
+                <input type="radio" id="hostel_no" name="hostel" value="no">
+                <label for="hostel_no">Day Scholar</label><br><br>
+ 
+                <label for="remarks">ADDRESS</label><br>
+                <textarea id="remarks" name="remarks" rows="5" cols="40" placeholder="Enter the address"></textarea><br><br>
+ 
+                <input type="submit" value="Submit ">
+                <input type="reset" value="Reset ">
+            </fieldset>
+        </form>
+    </section>
+</main>
+</body>
+</html>
+
